@@ -1,0 +1,15 @@
+venv/
+venv311/
+__pycache__/
+*.pyc
+
+.idea/
+*.iml
+
+*.exe
+*.mp3
+*.tmp
+*.zip
+*.rar
+
+outputs/

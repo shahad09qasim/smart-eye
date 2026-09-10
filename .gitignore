@@ -13,3 +13,22 @@ __pycache__/
 *.rar
 
 outputs/
+AI-PROJECT/venv311/
+AI-PROJECT/.venv/
+AI-PROJECT/venv/
+AI-PROJECT/__pycache__/
+AI-PROJECT/.idea/
+AI-PROJECT/models/
+*.pyc
+
+AI-PROJECT/ai_env/
+AI-PROJECT/florence_env/
+
+**/.venv/
+**/venv/
+**/venv*/
+**/*_env/
+**/__pycache__/
+**/.idea/
+**/models/
+*.pyc
